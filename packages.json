@@ -12,6 +12,18 @@
         "url": "https://github.com/bnaras/scip"
     },
     {
+        "package": "ECOSolveR",
+        "url": "https://github.com/bnaras/ECOSolveR"
+    },
+    {
+        "package": "cubature",
+        "url": "https://github.com/bnaras/cubature"
+    },
+    {
+        "package": "openfhe.R",
+        "url": "https://github.com/openfheorg/openfhe.R"
+    },
+    {
         "package": "diffcp",
         "url": "https://github.com/bnaras/diffcp"
     },
@@ -22,5 +34,74 @@
     {
         "package": "Uno",
         "url": "https://github.com/bnaras/Uno"
-    }    
+    },
+    {
+        "package": "ASSISTant",
+        "url": "https://github.com/bnaras/ASSISTant"
+    },
+    {
+        "package": "banditpam",
+        "url": "https://github.com/motiwari/BanditPAM",
+        "subdir": "R_package/banditpam"
+    },
+    {
+        "package": "bcaboot",
+        "url": "https://github.com/bnaras/bcaboot"
+    },
+    {
+        "package": "clarabel",
+        "url": "https://github.com/oxfordcontrol/clarabel-r"
+    },
+    {
+        "package": "conTree",
+        "url": "https://github.com/bnaras/conTree"
+    },
+    {
+        "package": "deconvolveR",
+        "url": "https://github.com/bnaras/deconvolveR"
+    },
+    {
+        "package": "distcomp",
+        "url": "https://github.com/bnaras/distcomp"
+    },
+    {
+        "package": "homomorpheR",
+        "url": "https://github.com/bnaras/homomorpheR"
+    },
+    {
+        "package": "ipopt",
+        "url": "https://github.com/bnaras/ipopt"
+    },
+    {
+        "package": "locfdr",
+        "url": "https://github.com/bnaras/locfdr"
+    },
+    {
+        "package": "osqp",
+        "url": "https://github.com/osqp/osqp-r"
+    },
+    {
+        "package": "pamr",
+        "url": "https://github.com/bnaras/pamr"
+    },
+    {
+        "package": "piqp",
+        "url": "https://github.com/PREDICT-EPFL/piqp-r"
+    },
+    {
+        "package": "PMA",
+        "url": "https://github.com/bnaras/PMA"
+    },
+    {
+        "package": "SBCpip",
+        "url": "https://github.com/bnaras/SBCpip"
+    },
+    {
+        "package": "sglr",
+        "url": "https://github.com/bnaras/sglr"
+    },
+    {
+        "package": "sp23design",
+        "url": "https://github.com/bnaras/sp23design"
+    }
 ]
