@@ -103,5 +103,9 @@
     {
         "package": "sp23design",
         "url": "https://github.com/bnaras/sp23design"
+    },
+    {
+        "package": "moreau",
+        "url": "https://github.com/bnaras/moreau-r"
     }
 ]
